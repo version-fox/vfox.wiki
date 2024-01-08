@@ -1,4 +1,3 @@
-
 ```bash
 vfox - VersionFox, a tool for sdk version management
 vfox available [<category>]     List all available plugins
@@ -9,11 +8,8 @@ vfox info <sdk-name>            Show plugin info
 vfox search <sdk-name>          Search available versions of a SDK
 vfox install <sdk-name>@<version> Install the specified version of SDK
 vfox uninstall <sdk-name>@<version> Uninstall the specified version of SDK
-vfox use <sdk-name>@<version>   Use the specified version of SDK
-vfox use <sdk-name>             Select the version to use
-vfox list <sdk-name>              List all installed versions of SDK
-vfox list                      List all installed versions of all SDKs
-vfox current <sdk-name>           Show the current version of SDK
-vfox current                   Show the current version of all SDKs
+vfox use [--global --project --session] <sdk-name>[@<version>]   Use the specified version of SDK for different scope
+vfox list [<sdk-name>]              List all installed versions of SDK
+vfox current [<sdk-name>]           Show the current version of SDK
 vfox help                      Show this help message
 ```
