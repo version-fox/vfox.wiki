@@ -66,7 +66,7 @@ Please ensure that you have the necessary permissions to install software on you
 echo 'eval "$(vfox activate bash)"' >> ~/.bashrc
 echo 'eval "$(vfox activate zsh)"' >> ~/.zshrc
 echo 'vfox activate fish | source' >> ~/.config/fish/config.fish
-Add-Content -Path $PROFILE -Value 'Invoke-Expression (vfox activate pwsh)'
+Add-Content -Path $PROFILE -Value 'Invoke-Expression "$(vfox activate pwsh)"'
 ```
 
 ## Usage
