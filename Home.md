@@ -2,11 +2,12 @@
   <img src="https://github.com/version-fox/vfox/blob/main/logo.png" alt="Logo" width="250" height="250">
 </p>
 
-## Why use VersionFox?
+# Welcome to the VersionFox Wiki!
 
-- **cross-platform support** (Windows, Linux, macOS)
-- single CLI for multiple languages
-- **consistent commands** to manage all your languages
-- simple **plugin system** to add support for your language of choice
-- shell completion available for common shells (Bash, Zsh, Powershell)
-- **it's similar to `asdf-vm`, but offers more simple commands and genuine cross-platform unification.**
+This is the home page of the VersionFox wiki.
+
+Here you can find information about how to use vfox, including:
+
+- [Getting Started](GettingStarted.md)
+- [Command Reference](CommandReference.md)
+- [FAQ](FAQ.md)
