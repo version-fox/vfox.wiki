@@ -22,7 +22,9 @@
 |Plugin Feature| VersionFox | asdf-vm |
 | --- | --- | --- |
 | Official Plugin Repository | ✅ | ✅ |
-| Custom Plugin | ✅ | ✅|
+| Remote Plugin | ✅ | ✅|
+| Local Plugin | ✅ | ❌|
+| Git Dependency | ❌ | ✅|
 
 # 2. Performance Differences
 > We use [hyperfine](https://github.com/sharkdp/hyperfine) for benchmarking.
