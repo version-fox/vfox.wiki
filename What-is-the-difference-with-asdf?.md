@@ -17,7 +17,7 @@
 | Cmd | ✅ | ❌ |
 | Bash | ✅ | ✅ |
 | Zsh | ✅ | ✅ |
-| Fish | ⌛️ | ✅ |
+| Fish | ✅ | ✅ |
 
 |Plugin Feature| VersionFox | asdf-vm |
 | --- | --- | --- |
