@@ -61,6 +61,14 @@ For Windows users, please follow the steps below to install:
 
 Please ensure that you have the necessary permissions to install software on your machine.
 
+## Hook vfox into your shell (pick the right one for your shell):
+```bash
+echo 'eval "$(vfox activate bash)"' >> ~/.bashrc
+echo 'eval "$(vfox activate zsh)"' >> ~/.zshrc
+echo 'vfox activate fish | source' >> ~/.config/fish/config.fish
+Add-Content -Path $PROFILE -Value 'Invoke-Expression (vfox activate pwsh)'
+```
+
 ## Usage
 
 [![asciicast](https://asciinema.org/a/629106.svg)](https://asciinema.org/a/629106)
