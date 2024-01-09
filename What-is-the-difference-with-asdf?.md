@@ -26,6 +26,12 @@
 | Local Plugin | ✅ | ❌|
 | Git Dependency | ❌ | ✅|
 
+|Dependency| VersionFox | asdf-vm |
+| --- | --- | --- |
+| git | ❌ | ✅ |
+| curl | ❌ | ✅|
+| coreutils | ❌ | ✅|
+
 # 2. Performance Differences
 > We use [hyperfine](https://github.com/sharkdp/hyperfine) for benchmarking.
 
