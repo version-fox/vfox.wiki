@@ -35,12 +35,9 @@
 
 <img width="905" alt="image" src="https://github.com/version-fox/vfox/assets/40265686/20170958-118b-44a0-9174-689fe6b13d4c">
 
-## 2.1 Switch Version (2.6X Faster)
+## 2.1 Switch Version (5X Faster)
 
-> Since VersionFox utilizes the shell's hook mechanism to switch environments, it essentially executes two commands.
-But you don't need to do the latter when you use it!
-
-<img width="905" alt="image" src="https://github.com/version-fox/vfox/assets/40265686/68c616a1-329c-4906-afd4-07428c68d600">
+<img width="905" alt="image" src="https://github.com/version-fox/vfox/assets/40265686/7e262bb3-8164-4d9c-a8d2-da65564b9b9c">
 
 
 ## 2.2 List installed versions (7.8X Faster)
