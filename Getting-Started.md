@@ -67,8 +67,8 @@ echo 'eval "$(vfox activate bash)"' >> ~/.bashrc
 echo 'eval "$(vfox activate zsh)"' >> ~/.zshrc
 echo 'vfox activate fish | source' >> ~/.config/fish/config.fish
 
-Powershell 7.x
-Add-Content -Path $PROFILE -Value 'Invoke-Expression "$(vfox activate pwsh)"' 
+Add the following line to your $PROFILE:
+Invoke-Expression "$(vfox activate pwsh)"
 ```
 
 ## Usage
