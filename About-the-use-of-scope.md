@@ -9,6 +9,7 @@ VersionFox provides the following three scopes:
 This will create a `.tool-versions` file in `$HOME/.version-fox/` directory to record the used SDK and its versions.
 
 **Command**: `vfox use -g <sdk-name>[@<version>]`
+
 **Desc**: Valid in global scope
 
 ### Project
