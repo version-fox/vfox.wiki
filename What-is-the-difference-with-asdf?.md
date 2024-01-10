@@ -5,7 +5,7 @@
 | Linux | ✅ | ✅ |
 | macOS | ✅ | ✅ |
 
-> [About The Use Of Scope](https://github.com/version-fox/vfox/wiki/About-the-use-of-scope)
+> [About the use of scope](https://github.com/version-fox/vfox/wiki/About-the-use-of-scope)
 
 |Scope support| VersionFox | asdf-vm ||
 | --- | --- | --- | --- |
