@@ -26,7 +26,6 @@
 | Official Plugin Repository | ✅ | ✅ |
 | Remote Plugin | ✅ | ✅|
 | Local Plugin | ✅ | ❌|
-| Git Dependency | ❌ | ✅|
 
 |Dependency| VersionFox | asdf-vm |
 | --- | --- | --- |
