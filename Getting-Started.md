@@ -73,7 +73,9 @@ Invoke-Expression "$(vfox activate pwsh)"
 
 ## Usage
 
-[![asciicast](https://asciinema.org/a/629106.svg)](https://asciinema.org/a/629106)
+### Demo
+
+[![asciicast](https://asciinema.org/a/630778.svg)](https://asciinema.org/a/630778)
 
 ### 0. List Available Plugins
 **Command** : `vfox available [<category>]`
