@@ -102,30 +102,30 @@ VersionFox supports the installation of both official and custom plugins.
 
  - `vfox add [--alias <sdk-name>] <plugin-name>`: This command installs a plugin from the official repository. An alias for the plugin can also be set.
 
- - `vfox add [--source <url/path>] <sdk-name>`: This command installs a plugin from a specified path or URL and assigns it a name.
+ - `vfox add [--source <url/path>]`: This command installs a plugin from a specified path or URL and assigns it a name.
 
 ```bash
-$ vfox add --alias node node/node
-Adding plugin from https://raw.githubusercontent.com/version-fox/version-fox-plugins/main/node/node.lua...
+$ vfox add --alias node nodejs/nodejs
+Adding plugin from https://raw.githubusercontent.com/version-fox/version-fox-plugins/main/nodejs/nodejs.lua...
 Checking plugin...
 Plugin info:
-Name    -> node
+Name    -> nodejs
 Author  -> Lihan
 Version -> 0.0.1
-Path    -> /${HOME}/.version-fox/plugins/node.lua
+Path    -> /${HOME}/.version-fox/plugins/nodejs.lua
 Add node plugin successfully! 
-Please use `vfox install node@<version>` to install the version you need.
+Please use `vfox install nodejs@<version>` to install the version you need.
 ```
 
 VersionFox has no restrictions on the installation sources of plug-ins that means you can add your custom plugins
 or use plugins shared by others. 
 
 ```bash
-$ vfox add --source https://raw.githubusercontent.com/version-fox/version-fox-plugins/main/node/node.lua custom-node
-Adding plugin from https://raw.githubusercontent.com/version-fox/version-fox-plugins/main/node/node.lua...
+$ vfox add --source https://raw.githubusercontent.com/version-fox/version-fox-plugins/main/nodejs/nodejs.lua custom-node
+Adding plugin from https://raw.githubusercontent.com/version-fox/version-fox-plugins/main/nodejs/nodejs.lua...
 Checking plugin...
 Plugin info:
-Name    -> node
+Name    -> nodejs
 Author  -> Lihan
 Version -> 0.0.1
 Path    -> /${HOME}/.version-fox/plugins/custom-node.lua
