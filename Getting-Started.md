@@ -112,9 +112,9 @@ Plugin info:
 Name    -> nodejs
 Author  -> Lihan
 Version -> 0.0.1
-Path    -> /${HOME}/.version-fox/plugins/nodejs.lua
+Path    -> /${HOME}/.version-fox/plugins/node.lua
 Add node plugin successfully! 
-Please use `vfox install nodejs@<version>` to install the version you need.
+Please use `vfox install node@<version>` to install the version you need.
 ```
 
 VersionFox has no restrictions on the installation sources of plug-ins that means you can add your custom plugins
