@@ -139,8 +139,8 @@ After installing the corresponding plugin, you can use the `vfox search <sdk-nam
 of that SDK. For example:
 
 ```bash
-$ vfox search node
-Please select a version of node [type to search]: 
+$ vfox search nodejs
+Please select a version of nodejs [type to search]: 
 ->  v21.4.0 [npm v10.2.4]
    ...
    v20.10.0 (LTS) [npm v10.2.3]
@@ -165,21 +165,20 @@ VersionFox provides two ways to install SDKs:
    version of the SDK. For example:
 
 ```bash
-$ vfox install node@20.10.0
-Installing node@20.10.0...
+$ vfox install nodejs@20.10.0
+Installing nodejs@20.10.0...
 Downloading... 100% [===========] (6.7 MB/s)        
 Unpacking ${HOME}/.version-fox/cache/node/node-v20.10.0-darwin-x64.tar.gz...
-Install node@20.10.0 success! 
-Please use vfox use node@20.10.0 to use it.
+Install nodejs@20.10.0 success! 
+Please use vfox use nodejs@20.10.0 to use it.
 ```
 
 Regardless of the platform, VersionFox will install SDKs in a unified directory `${HOME}/.version-fox/cache`, divided
-by `<
-sdk-name>`. Here is the directory structure:
+by `<sdk-name>`. Here is the directory structure:
 
 ```bash
     ${HOME}/.version-fox/cache
-    ├── node
+    ├── nodejs
     │   ├── v20.10.0
     │   ├── v18.10.0
     ├── java
@@ -192,8 +191,8 @@ sdk-name>`. Here is the directory structure:
 
 1. Use the `vfox use <sdk-name>@<version>` command to use the specified version of the SDK. For example:
     ```bash
-    $ vfox use node@20.10.0
-    Now using node@20.10.0
+    $ vfox use nodejs@20.10.0
+    Now using nodejs@20.10.0
     ```
 2. Use the `vfox use <sdk-name>` command to list all installed versions. You can use the up and down arrow keys to select
    or directly enter the version number for fuzzy search. Then, press Enter to confirm your choice. For example:
@@ -202,7 +201,7 @@ sdk-name>`. Here is the directory structure:
     Please select a version of node [type to search]: 
        8.16.2
     -> 20.10.0
-    Now using node@20.10.0
+    Now using nodejs@20.10.0
     ```
 
 This is one of the most frequently used commands! If you find the command too long, you can use `vfox u <sdk-name>` as a
@@ -218,8 +217,8 @@ Of course, VersionFox offers more features!
 Command: `vfox uninstall <sdk-name>@<version>` or `vfox un <sdk-name>@<version>`
 
 ```bash
-$ vfox un node@20.10.0
-Uninstall node@20.10.0 success!
+$ vfox un nodejs@20.10.0
+Uninstall nodejs@20.10.0 success!
 ```
 
 ### View Installed SDK Versions
@@ -229,7 +228,7 @@ Uninstall node@20.10.0 success!
 Command: `vfox list <sdk-name>` or `vfox ls <sdk-name>`
 
 ```bash
-$ vfox ls node
+$ vfox ls nodejs
 -> 20.10.0 (current)
 -> 18.10.0
 ...
@@ -242,7 +241,7 @@ Command: `vfox list` or `vfox ls`
 ```bash
 $ vfox ls
 All installed sdk versions
-└─┬node
+└─┬nodejs
   ├──v8.16.2
   └──v20.10.0
 └─┬java
@@ -258,7 +257,7 @@ All installed sdk versions
 Command : `vfox current <sdk-name>` or `vfox c <sdk-name>`
 
 ```bash
-$ vfox c node
+$ vfox c nodejs
 -> v20.10.0
 ```
 
@@ -268,7 +267,7 @@ Command: `vfox current` or `vfox c`
 
 ```bash
 $ vfox c
-node -> v20.10.0
+nodejs -> v20.10.0
 java -> v11.0.12
 ```
 
@@ -277,7 +276,7 @@ java -> v11.0.12
 Command: `vfox info <sdk-name>`
 
 ```bash
-$ vfox info node
+$ vfox info nodejs
 ```
 
 ### Remove Plugin
@@ -285,7 +284,7 @@ $ vfox info node
 Command: `vfox remove <sdk-name>`
 
 ```bash
-$ vfox remove node
+$ vfox remove nodejs
 ```
 
 ### Update Plugin
@@ -293,5 +292,5 @@ $ vfox remove node
 Command: `vfox update <sdk-name>`
 
 ```bash
-$ vfox update node
+$ vfox update nodejs
 ```
