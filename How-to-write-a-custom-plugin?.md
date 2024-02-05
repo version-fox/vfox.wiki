@@ -10,6 +10,7 @@ in the form of Lua scripts. The benefits of this approach are:
 
 ```lua
 
+
 --- Common libraries provided by VersionFox (optional)
 local http = require("http")
 local json = require("json")
@@ -22,19 +23,22 @@ OS_TYPE = ""
 ARCH_TYPE = ""
 
 PLUGIN = {
-    --- Plugin name, eg java, adoptium_jdk, etc.
-    --- NOTE: Use only underscores as hyphens.
+    --- Plugin name
     name = "java",
     --- Plugin author
     author = "Lihan",
     --- Plugin version
     version = "0.0.1",
-    description = "xxxxxx",
+    --- Plugin description
+    description = "xxx",
     -- Update URL
     updateUrl = "{URL}/sdk.lua",
+    -- minimum compatible vfox version
+    minRuntimeVersion = "0.2.2",
 }
 
---- Return information about the specified version based on ctx.version, including version, download URL, etc.
+--- Returns some pre-installed information, such as version number, download address, local files, etc.
+--- If checksum is provided, vfox will automatically check it for you.
 --- @param ctx table
 --- @field ctx.version string User-input version
 --- @return table Version information
@@ -42,22 +46,38 @@ function PLUGIN:PreInstall(ctx)
     return {
         --- Version number
         version = "xxx",
-        --- Download URL, support tar.gz tar.xz zip three formats
+        --- remote URL or local file path [optional]
         url = "xxx",
-        --- You just choose one of the checksum algorithms.
-        --- SHA256 checksum, first choice!
+        --- SHA256 checksum [optional]
         sha256 = "xxx",
-        --- sha1 checksum [optional]
-        sha1= "xxx",
-        --- sha512 checksum [optional]
-        sha512= "xxx",
         --- md5 checksum [optional]
         md5= "xxx",
+        --- sha1 checksum [optional]
+        sha1 = "xxx",
+        --- sha512 checksum [optional]
+        sha512 = "xx",
+        --- additional need files [optional]
+        addition = {
+            {
+                --- additional file name !
+                name = "xxx",
+                --- remote URL or local file path [optional]
+                url = "xxx",
+                --- SHA256 checksum [optional]
+                sha256 = "xxx",
+                --- md5 checksum [optional]
+                md5= "xxx",
+                --- sha1 checksum [optional]
+                sha1 = "xxx",
+                --- sha512 checksum [optional]
+                sha512 = "xx",
+            }
+        }
     }
 end
 
---- Extension point, called after PreInstall, can perform additional operations, 
---- such as file operations for the SDK installation directory
+--- Extension point, called after PreInstall, can perform additional operations,
+--- such as file operations for the SDK installation directory or compile source code
 --- Currently can be left unimplemented!
 function PLUGIN:PostInstall(ctx)
     --- ctx.rootPath SDK installation directory
@@ -86,13 +106,18 @@ function PLUGIN:Available(ctx)
     }
 end
 
---- Each SDK may have different environment variable configurations. 
+--- Each SDK may have different environment variable configurations.
 --- This allows plugins to define custom environment variables (including PATH settings)
 --- Note: Be sure to distinguish between environment variable settings for different platforms!
 --- @param ctx table Context information
 --- @field ctx.path string SDK installation directory
 function PLUGIN:EnvKeys(ctx)
+    --- this variable is same as ctx.sdkInfo['plugin-name'].path
     local mainPath = ctx.path
+    local sdkInfo = ctx.sdkInfo['sdk-name']
+    local path = sdkInfo.path
+    local version = sdkInfo.version
+    local name = sdkInfo.name
     return {
         {
             key = "JAVA_HOME",
@@ -104,7 +129,6 @@ function PLUGIN:EnvKeys(ctx)
         }
     }
 end
-
 ```
 
 ## Test Plugin
@@ -130,7 +154,10 @@ local http = require("http")
 assert(type(http) == "table")
 assert(type(http.get) == "function")
 local resp, err = http.get({
-    url = "http://ip.jsontest.com/"
+    url = "http://ip.jsontest.com/",
+    headers = {
+      ['Host'] = "localhost"
+    }
 })
 assert(err == nil)
 assert(resp.status_code == 200)
